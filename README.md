@@ -51,4 +51,4 @@ bundle exec ruby app.rb
 
 ブラウザで以下にアクセスします。
 
-http://localhost:4567
+http://localhost:4567/memos
