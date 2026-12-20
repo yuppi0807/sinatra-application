@@ -1,0 +1,12 @@
+<h1><%= h(@memo["title"]) %></h1>
+
+<div class="memo-detail"><%= h(@memo["detail"]) %></div>
+
+<div class="page-actions">
+  <a class="button-link" href="/memos/<%= h(@memo["id"]) %>/edit">変更</a>
+  <form action="/memos/<%= h(@memo["id"]) %>" method="post">
+    <input type="hidden" name="_method" value="delete">
+    <button type="submit" class="danger-button">削除</button>
+  </form>
+    <a href="/memos">一覧へ戻る</a>
+</div>
