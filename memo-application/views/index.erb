@@ -1,0 +1,10 @@
+<div class="table-scroll">
+  <% @memos.each do |memo| %>
+    <ul>
+      <li><a href="/memos/<%= h(memo["id"]) %>"><%= h(memo["title"]) %></a></li>
+    </ul>
+  <% end %>
+  <p>
+    <a class="button-link" href="/memos/new">追加</a>
+  </p>
+</div>

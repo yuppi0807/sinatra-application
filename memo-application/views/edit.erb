@@ -1,0 +1,18 @@
+<form class="memo-form" action="/memos/<%= h(@memo["id"]) %>" method="post">
+  <input type="hidden" name="_method" value="patch">
+
+  <div class="form-field">
+    <label for="title">タイトル</label>
+    <input type="text" id="title" name="title" value="<%= h(@memo["title"]) %>">
+  </div>
+
+  <div class="form-field">
+    <label for="detail">内容</label>
+    <textarea id="detail" name="detail" rows="5"><%= h(@memo["detail"]) %></textarea>
+  </div>
+
+  <div class="form-actions">
+    <button type="submit">変更</button>
+    <a href="/memos/<%= h(@memo["id"]) %>">詳細へ戻る</a>
+  </div>
+</form>
